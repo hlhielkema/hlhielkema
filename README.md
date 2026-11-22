@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-The Cat Fanciers Association (CFA) recognizes 44 breeds of cats.
+In 1987 cats overtook dogs as the number one pet in America.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
