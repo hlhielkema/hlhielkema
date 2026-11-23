@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-In 1987 cats overtook dogs as the number one pet in America.
+Cats can jump up to 7 times their tail length.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
