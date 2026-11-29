@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Cat families usually play best in even numbers. Cats and kittens should be acquired in pairs whenever possible.
+Lions are the only cats that live in groups, called prides. Every female within the pride is usually related.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
