@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Lions are the only cats that live in groups, called prides. Every female within the pride is usually related.
+If your cat snores, or rolls over on his back to expose his belly, it means he trusts you.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
