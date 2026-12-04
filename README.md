@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-An adult lion's roar can be heard up to five miles (eight kilometers) away.
+Cats can judge within 3 inches the precise location of a sound being made 1 yard away.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
