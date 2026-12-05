@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Cats can judge within 3 inches the precise location of a sound being made 1 yard away.
+British cat owners spend roughly 550 million pounds yearly on cat food.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
