@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Cats make about 100 different sounds. Dogs make only about 10.
+Female cats are polyestrous
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
