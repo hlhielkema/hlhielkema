@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Female cats are polyestrous
+Every year, nearly four million cats are eaten in Asia.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
