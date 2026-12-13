@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-A cat can jump up to five times its own height in a single bound.
+A group of cats is called a “clowder.”
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
