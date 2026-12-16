@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Both humans and cats have identical regions in the brain responsible for emotion.
+Cats must have fat in their diet because they can't produce it on their own.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
