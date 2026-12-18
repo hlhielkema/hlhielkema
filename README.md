@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-Cats respond better to women than to men, probably due to the fact that women's voices have a higher pitch.
+Julius Ceasar, Henri II, Charles XI, and Napoleon were all afraid of cats.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
