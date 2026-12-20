@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-There are approximately 60,000 hairs per square inch on the back of a cat and about 120,000 per square inch on its underside.
+In relation to their body size, cats have the largest eyes of any mammal.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
