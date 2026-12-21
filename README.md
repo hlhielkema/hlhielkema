@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-In relation to their body size, cats have the largest eyes of any mammal.
+It is estimated that cats can make over 60 different sounds.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
