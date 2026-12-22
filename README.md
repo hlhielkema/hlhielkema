@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-It is estimated that cats can make over 60 different sounds.
+In one stride, a cheetah can cover 23 to 26 feet (7 to 8 meters).
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
