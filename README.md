@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-There are up to 60 million feral cats in the United States alone.
+The cat's tail is used to maintain balance.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
