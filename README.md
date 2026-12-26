@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-A cat’s nose pad is ridged with a unique pattern, just like the fingerprint of a human.
+Cats with long, lean bodies are more likely to be outgoing, and more protective and vocal than those with a stocky build.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
