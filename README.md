@@ -9,7 +9,7 @@ I work for [Ydentic B.V.](https://github.com/Ydentic) as the lead software devel
 
 **🐈 Cat fact of the day:**
 ```
-There are more than 500 million domestic cats in the world, with approximately 40 recognized breeds.
+A cat’s heart beats nearly twice as fast as a human heart, at 110 to 140 beats a minute.
 ```
 
 *The cat fact of the day is updated daily using GitHub Actions.*
